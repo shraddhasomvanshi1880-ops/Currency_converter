@@ -1,0 +1,147 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+
+  background: linear-gradient(135deg, #eadf66, #a28e4b);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+.container {
+  background-color: #ffffff;
+  padding: 2rem;
+  border-radius: 1.5rem;
+  min-height: 45vh;
+  width: 65vh;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+}
+
+h2 {
+  text-align: center;
+  color: #6b5702;
+  margin-bottom: 1rem;
+}
+
+form {
+  margin: 2rem 0 1rem 0;
+}
+
+form,
+select,
+input,
+button {
+  width: 100%;
+  border: none;
+  outline: none;
+  border-radius: 0.75rem;
+}
+
+.amount p {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #444;
+}
+
+form input {
+  border: 1px solid #cbd5e1;
+  font-size: 1rem;
+  height: 3rem;
+  padding: 0.5rem;
+
+  background-color: #f8fafc;
+  transition: 0.3s;
+}
+
+form input:focus {
+  border-color: #664112;
+  box-shadow: 0 0 5px rgba(132, 66, 25, 0.5);
+}
+
+.dropdown {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 2rem;
+}
+
+.from,
+.to {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.from p,
+.to p {
+  margin-bottom: 0.5rem;
+  font-weight: 600;
+  color: #444;
+}
+
+.select-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  width: 7rem;
+  padding: 0.4rem;
+
+  border: 1px solid #cbd5e1;
+  border-radius: 0.75rem;
+
+  background-color: #f8fafc;
+}
+
+.select-container img {
+  max-width: 2rem;
+  margin-right: 0.3rem;
+}
+
+.select-container select {
+  width: auto;
+  font-size: 1rem;
+  background: transparent;
+  cursor: pointer;
+}
+
+.icon {
+  font-size: 1.8rem;
+  color: #7a5423;
+  margin-top: 1.5rem;
+}
+
+.msg {
+  margin: 2rem 0;
+
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 600;
+
+  color: #693217;
+}
+
+form button {
+  height: 3rem;
+
+  background: linear-gradient(135deg, #ca963b, #7d5c23);
+
+  color: white;
+  font-size: 1.1rem;
+  font-weight: bold;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  transform: scale(1.03);
+  opacity: 0.95;
+}
